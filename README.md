@@ -6,12 +6,15 @@
 <p>
   <a href="https://linkedin.com/in/arindampr">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="mailto:arinpr7@gmail.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.upwork.com/freelancers/~01705b2b1b5a152181">Upwork</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://cevrynt.com">Cevrynt</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://stripe.partners/directory/cevrynt">Stripe Partner Directory</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://calendly.com/arindamprs/meeting-with-arin">Book a call</a>
 </p>
 
 I build production software for teams that need it to keep working: SaaS platforms, CRMs, payment systems, and AI features that run on real data. Since 2018 I have taken products from first commit to scale, led engineering teams, and rescued systems that were failing in production.
+
+**Open for contract work.** I take fixed-scope builds for US teams and agencies: Stripe and payment integrations, Plaid and bank-data flows, AI features and n8n automations. [Hire me on Upwork](https://www.upwork.com/freelancers/~01705b2b1b5a152181) or [book a call](https://calendly.com/arindamprs/meeting-with-arin).
 
 <br>
 
